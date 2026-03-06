@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bankku - Setting</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            background-color: #F5F7FA;
+        }
+        
+        .menu-item:hover {
+            background-color: rgba(45, 156, 219, 0.1);
+            color: #2D9CDB;
+            transition: all 0.3s ease;
+        }
+        
+        .card-shadow {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        .gradient-blue {
+            background: linear-gradient(135deg, #2D9CDB 0%, #1E6F9F 100%);
+        }
+    </style>
+</head>
+<body class="bg-[#F5F7FA]">
+
+    <!-- Main Container -->
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar - Desktop Only -->
+        <aside class="hidden lg:flex flex-col w-64 bg-white border-r border-gray-200 h-screen fixed left-0 top-0 overflow-y-auto z-20">
+            <!-- Logo -->
+            <div class="flex items-center px-6 py-8">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/images/logo1.png" class="w-8 h-8">
+                    <span class="text-xl font-bold text-gray-800">Bankku.</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav class="flex-1 px-4">
+                <div class="space-y-1">
+                    <a href="index.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/home 1.png" class="w-5 h-5 opacity-60">
+                        <span>Dashboard</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/transfer 1.png" class="w-5 h-5 opacity-60">
+                        <span>Transactions</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/user 3 1.png" class="w-5 h-5 opacity-60">
+                        <span>Accounts</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/economic-investment 1.png" class="w-5 h-5 opacity-60">
+                        <span>Investments</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/credit-card 1.png" class="w-5 h-5 opacity-60">
+                        <span>Credit Cards</span>
+                    </a>
+                    <a href="loans.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/loan 2.png" class="w-5 h-5 opacity-60">
+                        <span>Loans</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/service 1.png" class="w-5 h-5 opacity-60">
+                        <span>Services</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/econometrics 1.png" class="w-5 h-5 opacity-60">
+                        <span>My Privileges</span>
+                    </a>
+                    <a href="setting_page1.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl  text-white font-medium">
+                        <img src="assets/images/settings solid 1.png">
+                        <span class="text-[#2D60FF]">Setting</span>
+                    </a>
+                </div>
+            </nav>
+            
+            <!-- User Profile -->
+            <div class="border-t border-gray-200 p-6">
+                <div class="flex items-center space-x-3">
+                    <img src="assets/images/profil1.png" class="w-10 h-10 rounded-full">
+                    <div>
+                        <p class="font-medium text-gray-800">Eddy Cusuma</p>
+                        <p class="text-xs text-gray-500">eddy@bankku.com</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile Header -->
+        <div class="lg:hidden fixed top-0 left-0 right-0 bg-white z-20 border-b border-gray-200 px-4 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/images/logo1.png" class="w-8 h-8">
+                    <span class="text-lg font-bold text-gray-800">Bankku.</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <img src="assets/images/profil1.png" class="w-8 h-8 rounded-full">
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="flex-1 lg:ml-64 overflow-y-auto h-screen pt-16 lg:pt-0">
+            <div class="p-4 md:p-6 lg:p-8">
+                
+                <!-- Header  -->
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 lg:mb-8">
+                    <h1 class="text-2xl lg:text-3xl font-semibold text-gray-800">Setting</h1>
+                    
+                    <div class="flex items-center space-x-4 mt-4 md:mt-0 w-full md:w-auto">
+                        <!-- Search Bar -->
+                        <div class="relative flex-1 md:flex-none">
+                            <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
+                            <input type="text" placeholder="Search for something" 
+                                class="w-full md:w-80 pl-10 pr-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-[#2D9CDB] focus:ring-2 focus:ring-blue-100 transition-all">
+                        </div>
+                        
+                        <!-- Icon setting (sama dengan index punya icon chat) -->
+                        <button class="relative bg-white p-3 rounded-xl border border-gray-200 hover:border-gray-300 transition-all hidden sm:block">
+                            <img src="assets/images/settings1.png" class="w-5 h-5">
+                        </button>
+                        
+                        <!-- Notification -->
+                        <button class="relative bg-white p-3 rounded-xl border border-gray-200 hover:border-gray-300 transition-all">
+                            <img src="assets/images/002-notification-1.png" class="w-5 h-5">
+                            <span class="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full ring-2 ring-white"></span>
+                        </button>
+                        
+                        <!-- Profile Picture -->
+                        <img src="assets/images/profil1.png" class="w-11 h-11 rounded-xl hidden md:block cursor-pointer hover:scale-105 transition-transform shadow-md">
+                    </div>
+                </div>
+
+                <!-- Setting Page 1 - Edit Profile -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 card-shadow">
+                    <!-- Navigation Tabs -->
+                    <div class="flex items-center gap-6 mb-8 border-b border-gray-200 pb-4">
+                        <a href="setting_page1.html" class="text-[#2D9CDB] font-medium border-b-2 border-[#2D9CDB] pb-4 -mb-4">Edit Profile</a>
+                        <a href="setting_page2.html" class="text-gray-500 hover:text-gray-700 font-medium">Preferences</a>
+                        <a href="setting_page3.html" class="text-gray-500 hover:text-gray-700 font-medium">Security</a>
+                    </div>
+
+                    <!-- Edit profile -->
+                    <div class="flex flex-col md:flex-row gap-6">
+
+                        <div class="md:w-32 lg:w-40 flex-shrink-0">
+                            <div class="relative">
+                                <img src="assets/images/profil1.png" 
+                                    class="w-24 h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 rounded-full object-cover border-4 border-white shadow-lg mx-auto md:mx-0"
+                                    alt="Profile">
+                                <button class="absolute bottom-0 right-0 md:right-0 bg-[#2D9CDB] text-white p-2 rounded-full hover:bg-[#1E6F9F] transition-all shadow-md w-8 h-8 flex items-center justify-center">
+                                    <i class="fas fa-pencil-alt text-sm"></i>
+                                </button>
+                            </div>
+                            <p class="text-sm text-gray-500 mt-2 text-center md:text-left">Charlene Reed</p>
+                        </div>
+
+                        <div class="flex-1">
+                            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+                                <!-- KOLOM KIRI FORM -->
+                                <div class="space-y-6">
+                                    <!-- Your Name (SEJAJAR DENGAN FOTO) -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Your Name</label>
+                                        <input type="text" value="Charlene Reed" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- User Name -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">User Name</label>
+                                        <input type="text" value="Charlene Reed" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- Email -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Email</label>
+                                        <input type="email" value="charlenereed@gmail.com" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- Password -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Password</label>
+                                        <input type="password" value="********" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- Date of Birth -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Date of Birth</label>
+                                        <input type="text" value="25 January 1990" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                </div>
+
+                                <div class="space-y-6">
+                                    <!-- Present Address -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Present Address</label>
+                                        <input type="text" value="San Jose, California, USA" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- Permanent Address -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Permanent Address</label>
+                                        <input type="text" value="San Jose, California, USA" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- City -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">City</label>
+                                        <input type="text" value="San Jose" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- Postal Code -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Postal Code</label>
+                                        <input type="text" value="45962" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                    
+                                    <!-- Country -->
+                                    <div>
+                                        <label class="block text-sm text-gray-500 mb-2">Country</label>
+                                        <input type="text" value="USA" 
+                                            class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:border-[#2D9CDB] bg-gray-50 text-[#718EBF]">
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Save -->
+                            <div class="mt-8 flex justify-end">
+                                <button class="bg-[#1814F3] text-white px-10 py-3 rounded-xl hover:bg-[#1E6F9F] transition-all font-medium shadow-md hover:shadow-lg">
+                                    Save
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Navigation for Mobile -->
+                <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-2 z-20">
+                    <div class="flex justify-around items-center">
+                        <a href="index.html" class="flex flex-col items-center p-2 text-gray-500">
+                            <img src="assets/images/home 1.png" class="w-5 h-5 opacity-60">
+                            <span class="text-xs mt-1">Home</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-2 text-gray-500">
+                            <img src="assets/images/transfer 1.png" class="w-5 h-5 opacity-60">
+                            <span class="text-xs mt-1">Trans</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-2 text-gray-500">
+                            <img src="assets/images/credit-card 1.png" class="w-5 h-5 opacity-60">
+                            <span class="text-xs mt-1">Cards</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-2 text-[#2D9CDB]">
+                            <img src="assets/images/settings solid 2.png" class="w-5 h-5">
+                            <span class="text-xs mt-1">Settings</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

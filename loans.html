@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bankku - Loans</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            background-color: #F5F7FA;
+        }
+        
+        .menu-item:hover {
+            background-color: rgba(45, 156, 219, 0.1);
+            color: #2D9CDB;
+            transition: all 0.3s ease;
+        }
+        
+        .card-shadow {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        .gradient-blue {
+            background: linear-gradient(135deg, #2D9CDB 0%, #1E6F9F 100%);
+        }
+
+        .loan-card:hover {
+            transform: translateY(-4px);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-[#F5F7FA]">
+
+    <!-- Main Container -->
+    <div class="flex h-screen overflow-hidden">
+        <!-- Sidebar - Desktop Only -->
+        <aside class="hidden lg:flex flex-col w-64 bg-white border-r border-gray-200 h-screen fixed left-0 top-0 overflow-y-auto z-20">
+            <!-- Logo -->
+            <div class="flex items-center px-6 py-8">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/images/logo1.png" class="w-8 h-8">
+                    <span class="text-xl font-bold text-gray-800">Bankku.</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <nav class="flex-1 px-4">
+                <div class="space-y-1">
+                    <a href="index.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/home 1.png" class="w-5 h-5 opacity-60">
+                        <span>Dashboard</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/transfer 1.png" class="w-5 h-5 opacity-60">
+                        <span>Transactions</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/user 3 1.png" class="w-5 h-5 opacity-60">
+                        <span>Accounts</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/economic-investment 1.png" class="w-5 h-5 opacity-60">
+                        <span>Investments</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/credit-card 1.png" class="w-5 h-5 opacity-60">
+                        <span>Credit Cards</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl  text-[#1814F3]">
+                        <img src="assets/images/loan 1.png">
+                        <span>Loans</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/service 1.png" class="w-5 h-5 opacity-60">
+                        <span>Services</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/econometrics 1.png" class="w-5 h-5 opacity-60">
+                        <span>My Privileges</span>
+                    </a>
+                    <a href="setting_page1.html" class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-600 hover:bg-gray-50 menu-item">
+                        <img src="assets/images/settings solid 2.png" class="w-5 h-5 opacity-60">
+                        <span>Setting</span>
+                    </a>
+                </div>
+            </nav>
+            
+            <!-- User Profile -->
+            <div class="border-t border-gray-200 p-6">
+                <div class="flex items-center space-x-3">
+                    <img src="assets/images/profil1.png" class="w-10 h-10 rounded-full">
+                    <div>
+                        <p class="font-medium text-gray-800">Eddy Cusuma</p>
+                        <p class="text-xs text-gray-500">eddy@bankku.com</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile Header -->
+        <div class="lg:hidden fixed top-0 left-0 right-0 bg-white z-20 border-b border-gray-200 px-4 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/images/logo1.png" class="w-8 h-8">
+                    <span class="text-lg font-bold text-gray-800">Bankku.</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <img src="assets/images/profil1.png" class="w-8 h-8 rounded-full">
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="flex-1 lg:ml-64 overflow-y-auto h-screen pt-16 lg:pt-0">
+            <div class="p-4 md:p-6 lg:p-8">
+                
+                <!-- Header -->
+                <!-- Header  -->
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 lg:mb-8">
+                    <h1 class="text-2xl lg:text-3xl font-semibold text-gray-800">Loans</h1>
+                    
+                    <div class="flex items-center space-x-4 mt-4 md:mt-0 w-full md:w-auto">
+                        <!-- Search Bar -->
+                        <div class="relative flex-1 md:flex-none">
+                            <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 text-sm"></i>
+                            <input type="text" placeholder="Search for something" 
+                                class="w-full md:w-80 pl-10 pr-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:border-[#2D9CDB] focus:ring-2 focus:ring-blue-100 transition-all">
+                        </div>
+                        
+                        <!-- Icon setting (sama dengan index punya icon chat) -->
+                        <button class="relative bg-white p-3 rounded-xl border border-gray-200 hover:border-gray-300 transition-all hidden sm:block">
+                            <img src="assets/images/settings1.png" class="w-5 h-5">
+                        </button>
+                        
+                        <!-- Notification -->
+                        <button class="relative bg-white p-3 rounded-xl border border-gray-200 hover:border-gray-300 transition-all">
+                            <img src="assets/images/002-notification-1.png" class="w-5 h-5">
+                            <span class="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full ring-2 ring-white"></span>
+                        </button>
+                        
+                        <!-- Profile Picture -->
+                        <img src="assets/images/profil1.png" class="w-11 h-11 rounded-xl hidden md:block cursor-pointer hover:scale-105 transition-transform shadow-md">
+                    </div>
+                </div>
+
+                <!-- Loan Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                    <!-- Personal Loans -->
+                    <div class="bg-[#FFFFFF] text-[#232323] p-6 rounded-2xl card-shadow loan-card cursor-pointer flex items-center gap-4">
+                        <img src="assets/images/personal loans.png" class="w-10 h-10 rounded-full">
+                        <div>
+                            <p class="text-sm text-[#718EBF]">Personal Loans</p>
+                            <p class="text-3xl font-bold">$50,000</p>
+                        </div>
+                    </div>
+                                        
+                    <!-- Corporate Loans -->
+                    <div class="bg-[#FFFFFF] text-[#232323] p-6 rounded-2xl card-shadow loan-card cursor-pointer flex items-center gap-4">
+                        <img src="assets/images/corporate loans.png" class="w-10 h-10 rounded-full">
+                        <div>
+                        <p class="text-sm text-[#718EBF]">Corporate Loans</p>
+                        <p class="text-3xl font-bold">$100,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Business Loans -->
+                    <div class="bg-[#FFFFFF] text-[#232323] p-6 rounded-2xl card-shadow loan-card cursor-pointer flex items-center gap-4">
+                        <img src="assets/images/business loans.png" class="w-10 h-10 rounded-full">
+                        <div>
+                        <p class="text-sm text-[#718EBF]">Business Loans</p>
+                        <p class="text-3xl font-bold">$100,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Custom Loans -->
+                    <div class="bg-[#FFFFFF] text-[#232323] p-6 rounded-2xl card-shadow loan-card cursor-pointer flex items-center gap-4">
+                        <img src="assets/images/custome loans.png" class="w-10 h-10 rounded-full">
+                        <div>
+                        <p class="text-sm text-[#718EBF]">Custom Loans</p>
+                        <p class="text-3xl font-bold">$100,000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Loans Overview -->
+                <div>
+                    <h2 class="text-xl font-semibold text-gray-800 mb-4">Active Loans Overview</h2>
+                    
+                    <!-- Table Container -->
+                    <div class="bg-white rounded-2xl card-shadow overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <!-- Table Header -->
+                            <thead>
+                                <tr class="border-b border-gray-200 bg-gray-50">
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">SL No</th>
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">Loan Money</th>
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">Left to repay</th>
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">Duration</th>
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">Interest rate</th>
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">Installment</th>
+                                    <th class="px-6 py-4 text-left text-xs font-medium text-[#718EBF] uppercase tracking-wider">Repay</th>
+                                </tr>
+                            </thead>
+                            
+                            <!-- Table Body -->
+                            <tbody class="divide-y divide-gray-200">
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">01</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$100,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$40,500</td>
+                                    <td class="px-6 py-4 text-gray-600">8 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">12%</td>
+                                    <td class="px-6 py-4 text-gray-600">$2,000/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#1814F3] text-[#1814F3] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">02</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$500,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$250,000</td>
+                                    <td class="px-6 py-4 text-gray-600">36 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">10%</td>
+                                    <td class="px-6 py-4 text-gray-600">$8,000/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">03</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$900,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$40,500</td>
+                                    <td class="px-6 py-4 text-gray-600">12 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">12%</td>
+                                    <td class="px-6 py-4 text-gray-600">$5,000/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">04</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$50,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$40,500</td>
+                                    <td class="px-6 py-4 text-gray-600">25 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">5%</td>
+                                    <td class="px-6 py-4 text-gray-600">$2,000/month</td>
+                                    <td class="px-6 py-4">
+                                       <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">05</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$50,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$40,500</td>
+                                    <td class="px-6 py-4 text-gray-600">5 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">16%</td>
+                                    <td class="px-6 py-4 text-gray-600">$10,000/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">06</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$80,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$25,500</td>
+                                    <td class="px-6 py-4 text-gray-600">14 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">8%</td>
+                                    <td class="px-6 py-4 text-gray-600">$2,000/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">07</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$12,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$5,500</td>
+                                    <td class="px-6 py-4 text-gray-600">9 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">13%</td>
+                                    <td class="px-6 py-4 text-gray-600">$500/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition-colors">
+                                    <td class="px-6 py-4 text-gray-800">08</td>
+                                    <td class="px-6 py-4 font-medium text-gray-800">$160,000</td>
+                                    <td class="px-6 py-4 text-gray-600">$100,800</td>
+                                    <td class="px-6 py-4 text-gray-600">3 Months</td>
+                                    <td class="px-6 py-4 text-gray-600">12%</td>
+                                    <td class="px-6 py-4 text-gray-600">$900/month</td>
+                                    <td class="px-6 py-4">
+                                        <button class="border border-[#232323] text-[#232323] px-4 py-1.5 rounded-lg text-xs hover:bg-[#2D9CDB] hover:text-white transition-colors">
+                                            Repay
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                            
+                            <!-- Total -->
+                            <tfoot class="bg-gray-50 border-t border-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 font-semibold text-[#FE5C73]">Total</td>
+                                    <td class="px-6 py-4 font-semibold text-[#FE5C73]">$125,000</td>
+                                    <td class="px-6 py-4 font-semibold text-[#FE5C73]">$750,000</td>
+                                    <td class="px-6 py-4"></td>
+                                    <td class="px-6 py-4"></td>
+                                    <td class="px-6 py-4 font-semibold text-[#FE5C73]">$50,000/month</td>
+                                    <td class="px-6 py-4"></td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Bottom Navigation for Mobile -->
+                <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-2 z-20">
+                    <div class="flex justify-around items-center">
+                        <a href="index.html" class="flex flex-col items-center p-2 text-gray-500">
+                            <img src="assets/images/home 1.png" class="w-5 h-5 opacity-60">
+                            <span class="text-xs mt-1">Home</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-2 text-gray-500">
+                            <img src="assets/images/transfer 1.png" class="w-5 h-5 opacity-60">
+                            <span class="text-xs mt-1">Trans</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-2 text-gray-500">
+                            <img src="assets/images/credit-card 1.png" class="w-5 h-5 opacity-60">
+                            <span class="text-xs mt-1">Cards</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-2 text-[#2D9CDB]">
+                            <img src="assets/images/loan 2.png" class="w-5 h-5">
+                            <span class="text-xs mt-1">Loans</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
